@@ -7,6 +7,7 @@ import Landing from './pages/Landing.jsx';
 import Dashboard from './pages/Dashboard.jsx';
 import Leaderboard from './pages/Leaderboard.jsx';
 import RequireAdmin from './auth/RequireAdmin.jsx';
+import Logo from './components/Logo.jsx';
 import { useAuth } from './auth/AuthContext.jsx';
 import './extras.css';
 
@@ -22,7 +23,10 @@ export default function App() {
   return (
     <div className="app-shell">
       <header className="app-header">
-        <Link to="/" className="brand">🧩 Payroll Puzzle</Link>
+        <Link to="/" className="brand">
+          <Logo size={34} />
+          <span>Cross<span className="brand-work">Work</span></span>
+        </Link>
         <nav className="header-nav">
           {isAdmin && (
             <>

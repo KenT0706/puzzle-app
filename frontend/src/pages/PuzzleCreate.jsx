@@ -61,6 +61,11 @@ export default function PuzzleCreate() {
 
   const submit = async (e) => {
     e.preventDefault();
+        const filled = clues.filter((c) => c.number !== '' && c.number != null).length;
+    if (filled > 0 && filled < clues.length) {
+      setError('Fill in the No. for every clue, or leave it blank for all of them.');
+      return;
+    }
     setError(null);
     setSaving(true);
     const payload = {

@@ -130,3 +130,12 @@
 .participant-chip.idle { opacity: 0.55; }
 .participant-chip .dot { width: 8px; height: 8px; border-radius: 50%; background: #CFCBE6; }
 .participant-chip .dot.on { background: var(--green); }
+
+/* ---------- CrossWork brand ---------- */
+.app-shell .app-header .brand { gap: 0.6rem; font-size: 1.5rem; font-weight: 800; }
+.app-shell .app-header .brand svg { flex-shrink: 0; }
+.brand-work { color: var(--yellow); }
+.app-shell .app-header .brand-photo {
+  width: 46px; height: 46px; border-radius: 50%; object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.9); box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
