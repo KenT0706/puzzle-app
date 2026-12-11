@@ -169,6 +169,23 @@ class PlaySessionController extends Controller
         });
     }
 
+    // DELETE /api/sessions/{session} -- admin-only. Removes one attempt (and its players) for good.
+    public function destroy(PlaySession $session)
+    {
+        $session->delete();
+
+        return response()->json(null, 204);
+    }
+
+    // DELETE /api/puzzles/{puzzle}/sessions -- admin-only. Removes every attempt on one puzzle.
+    public function destroyAllForPuzzle(Puzzle $puzzle)
+    {
+        $count = $puzzle->sessions()->count();
+        $puzzle->sessions()->delete();
+
+        return response()->json(['deleted' => $count]);
+    }
+
     private function generateJoinCode(): string
     {
         do {

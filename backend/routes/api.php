@@ -36,4 +36,6 @@ Route::middleware(['auth:sanctum', 'admin'])->group(function () {
     Route::delete('/puzzles/{puzzle}', [PuzzleController::class, 'destroy']);
 
     Route::get('/dashboard', [DashboardController::class, 'index']);
+    Route::delete('/sessions/{session}', [PlaySessionController::class, 'destroy']);
+    Route::delete('/puzzles/{puzzle}/sessions', [PlaySessionController::class, 'destroyAllForPuzzle']);
 });
