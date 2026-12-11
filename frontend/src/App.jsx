@@ -53,7 +53,7 @@ export default function App() {
         </Routes>
       </main>
       <footer className="app-footer">
-        @ 2026 HR Training Consultancy. All rights reserved. Developed by Ken
+        @ 2026 HR Training Consultancy. All rights reserved. Developed by Ken Teng
       </footer>
     </div>
   );
