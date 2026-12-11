@@ -52,6 +52,9 @@ export default function App() {
           <Route path="/edit/:puzzleId" element={<RequireAdmin><PuzzleCreate /></RequireAdmin>} />
         </Routes>
       </main>
+      <footer className="app-footer">
+        @ 2026 HR Training Consultancy. All rights reserved. Developed by Ken
+      </footer>
     </div>
   );
 }
